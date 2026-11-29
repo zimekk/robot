@@ -180,6 +180,7 @@ const Result = z
         tabTextColor: z.string().nullable(),
       })
       .nullable(),
+    productSuiteDetails: z.unknown().nullable().optional(),
     productLinks: z.array(z.unknown()),
     callCenterPhoneNumber: z.string(),
     paymentTypeDescriptions: z.array(z.unknown()),
