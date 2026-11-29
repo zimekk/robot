@@ -32,8 +32,8 @@ const Ad = z.object({
   estate: z.string(),
   images: z
     .object({
-      large: z.string(),
-      medium: z.string(),
+      large: z.string().optional(),
+      medium: z.string().optional(),
       __typename: z.string().optional(),
     })
     .array(),
