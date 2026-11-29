@@ -145,6 +145,7 @@ const Advert = z
       })
       .strict()
       .nullable(),
+    listingEligibility: z.any().optional(),
     originAdId: z.any().optional(),
     priceEvaluation: z
       .object({
