@@ -96,7 +96,7 @@ export const ProductSchema = z
     }),
     questionsAndAnswers: z.boolean().optional(),
     promotionGainValue: z.unknown().nullable().optional(),
-    isFetching: z.boolean(),
+    isFetching: z.boolean().optional(),
   })
   .extend({
     photos: PhotoSchema.array().optional(),
@@ -182,6 +182,47 @@ export const ProductSchema = z
         left: z.number(),
       })
       .optional(),
+  })
+  .extend({
+    bestOutlet: z
+      .object({
+        productId: z.string(),
+        webUrl: z.string(),
+        priceInfo: z.object({
+          price: z.number(),
+          oldPrice: z.null(),
+          isPriceVisible: z.boolean(),
+          minPrice: z.null(),
+        }),
+        promotionInfo: z.null(),
+        promotionGainValue: z.null(),
+        name: z.string(),
+        descriptiveProductName: z.string(),
+        availabilityStatus: z.string(),
+        freeShipment: z.boolean(),
+        installmentMinimum: z.number().nullable(),
+        freeInstallment: z.boolean(),
+        installmentOffer: z
+          .object({
+            text: z.string(),
+            creditLineId: z.number(),
+            paymentMethodId: z.string(),
+          })
+          .nullable()
+          .optional(),
+        outletConditionName: z.string(),
+        originProductAvailabilityStatus: z.string(),
+      })
+      .optional(),
+    originProduct: z
+      .object({
+        productId: z.string(),
+        productName: z.string(),
+        webUrl: z.string(),
+        price: z.number(),
+      })
+      .optional(),
+    outletConditionName: z.string().optional(),
   });
 // .strict();
 
