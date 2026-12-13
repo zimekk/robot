@@ -229,6 +229,7 @@ export const SHOPS = [
 
 export const records = [
   {
+    blocked: true,
     data: {
       url: "https://www.autocentrum.pl/ac-ajax/stations-get-stations?zoom=6",
     },
@@ -1038,6 +1039,7 @@ export const records = [
         (path) => `https://www.rossmann.pl/szukaj?${path}&Page=1&PageSize=96`,
       )
       .map((url, i) => ({
+        blocked: true,
         data: {
           url,
         },
