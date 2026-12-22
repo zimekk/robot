@@ -590,6 +590,8 @@ export const records = [
       // "audi/q5?search%5Bfilter_enum_generation%5D=gen-fy-2017",
       "audi/q7?search%5Bfilter_enum_generation%5D=gen-ii-2015-q7",
       // "audi/q8",
+      "audi/q9",
+      "audi/rs-q8",
       "bmw/seria-5?search%5Bfilter_enum_generation%5D%5B0%5D=gen-g30-2017&search%5Bfilter_enum_generation%5D%5B1%5D=gen-g60-2023",
       "bmw/x3?search%5Bfilter_enum_generation%5D=gen-g01-2017",
       "bmw/x3?search%5Bfilter_enum_generation%5D=gen-g45-2024",
