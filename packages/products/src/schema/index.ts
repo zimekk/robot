@@ -194,7 +194,15 @@ export const ProductSchema = z
           isPriceVisible: z.boolean(),
           minPrice: z.number().nullable(),
         }),
-        promotionInfo: z.null(),
+        promotionInfo: z
+          .object({
+            code: z.string(),
+            discountedPrice: z.number(),
+            promotionEndDate: z.string(),
+            customerLimit: z.number(),
+            promotionStartDate: z.string(),
+          })
+          .nullable(),
         promotionGainValue: z.number().nullable(),
         name: z.string(),
         descriptiveProductName: z.string(),
