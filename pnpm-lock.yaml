@@ -840,7 +840,7 @@ importers:
     dependencies:
       nodemailer:
         specifier: ^11.0.0
-        version: 11.1.0
+        version: 11.4.0
       zod:
         specifier: ^4.1.13
         version: 4.6.7
@@ -1623,7 +1623,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       nodemailer:
         specifier: ^11.0.0
-        version: 11.1.0
+        version: 11.4.0
       pretty-bytes:
         specifier: ^7.0.0
         version: 7.2.0
@@ -6131,8 +6131,8 @@ packages:
     resolution: {integrity: sha512-wRNIrw4DmVLKQlbgOMdkMx27Wrpzes2hh5Jtbi2bjPd+4wJstWIqP5A+lscnqbm0xxmT5Bpg8Lec5ItEBwx6BQ==}
     engines: {node: '>=18'}
 
-  nodemailer@11.1.0:
-    resolution: {integrity: sha512-Bg69Z1Pb+k6fYoeoyJsNLmRWflW+sINpDq8+Ad5QDyEOT32qk/NpH6elDIqkrcEe7PHLrlRN+RJZp6z0nDFN0w==}
+  nodemailer@11.4.0:
+    resolution: {integrity: sha512-QBKGdTjfrPZQaqVYiq8fORsH4/kDb3gSoYtARkD0RPTP51OXm1eZdWW1lBapbTpHWq5vQrrL7vj60O3fYZzUSw==}
     engines: {node: '>=20.0.0'}
 
   normalize-path@3.0.0:
@@ -12143,7 +12143,7 @@ snapshots:
 
   node-releases@2.0.51: {}
 
-  nodemailer@11.1.0: {}
+  nodemailer@11.4.0: {}
 
   normalize-path@3.0.0: {}
 
