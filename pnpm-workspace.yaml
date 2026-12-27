@@ -6,3 +6,8 @@ allowBuilds:
   puppeteer: false
   unrs-resolver: false
 ignoreWorkspaceCycles: true
+overrides:
+  "@bull-board/ui": ~9.11.0
+  "@bull-board/api": ~9.10.5
+  "@bull-board/express": ~9.10.5
+  puppeteer: ^25
