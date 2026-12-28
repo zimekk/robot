@@ -51,7 +51,7 @@ export const update = async (
   data: { url: string },
   { json }: { json: unknown },
 ) =>
-  Schema.transform(({ json: { productsCount, results } }) =>
+  Schema.transform(({ json: { results = [] } }) =>
     results
       .reduce(
         (result, item) =>
