@@ -246,7 +246,7 @@ export interface Item {
 }
 
 export const Schema = z.object({
-  json: JsonSchema.partial().extend({
+  json: JsonSchema.extend({
     reason: z.string(),
-  }),
+  }).partial(),
 });
