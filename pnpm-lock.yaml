@@ -465,7 +465,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -508,7 +508,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -551,7 +551,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -594,7 +594,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -643,7 +643,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -686,7 +686,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       node-html-parser:
         specifier: ^8.0.0
         version: 8.0.4
@@ -729,7 +729,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -772,7 +772,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -859,7 +859,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -893,7 +893,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1019,7 +1019,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1062,7 +1062,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1105,7 +1105,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1151,7 +1151,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1191,7 +1191,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1234,7 +1234,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1280,7 +1280,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1326,7 +1326,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1366,7 +1366,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1561,7 +1561,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1678,7 +1678,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1718,7 +1718,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1752,7 +1752,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -1792,7 +1792,7 @@ importers:
         version: 5.3.0(supports-color@8.1.1)
       json-diff:
         specifier: ^1.0.3
-        version: 1.0.6
+        version: 1.1.1
       react:
         specifier: ^18.2.0 || ^19.0.0
         version: 19.3.1
@@ -3124,9 +3124,6 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@ewoudenberg/difflib@0.1.0':
-    resolution: {integrity: sha512-OU5P5mJyD3OoWYMWY+yIgwvgNS9cFAU10f+DDuvtogcWQOoJIsQ4Hy2McSfUfhKjq8L0FuWVb4Rt7kgA+XK86A==}
-
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
     engines: {node: '>=18.18.0'}
@@ -4450,10 +4447,6 @@ packages:
   colorette@2.0.20:
     resolution: {integrity: sha512-IfEDxwoWIjkeXL1eXcDiow4UbKjhLdq6/EuSVR9GMN7KVH3r9gQ83e73hsz1Nd1T3ijd5xv1wcWRYO+D6kCI2w==}
 
-  colors@1.4.0:
-    resolution: {integrity: sha512-a+UqTh4kgZg/SlGvfbzDHpgRu7AAQOmmqRHJnxhRZICKFUT91brVhNNt58CMWU9PsBbv3PDCZUHbVxuDiH2mtA==}
-    engines: {node: '>=0.1.90'}
-
   commander@12.1.0:
     resolution: {integrity: sha512-Vw8qHK3bZM9y/P10u3Vib8o/DdkvA2OtPtZvD871QKjy74Wj1WSKFILMPRPSdUSx5RFK1arlJzEtA4PkFgnbuA==}
     engines: {node: '>=18'}
@@ -5305,9 +5298,6 @@ packages:
     resolution: {integrity: sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw==}
     hasBin: true
 
-  heap@0.2.7:
-    resolution: {integrity: sha512-2bsegYkkHO+h/9MGbn6KWcE45cHZgPANo5LXF7EvWdT0yT2EguSVO1nDgU5c8+ZOPwp2vMNa7YFsJhVcDR9Sdg==}
-
   history@5.3.0:
     resolution: {integrity: sha512-ZqaKwjjrAYUYfLG+htGaIIZ4nioX2L70ZUMIFysS3xvBsSG4x/n1V6TXV3N8ZYNuFGlDirFg32T7B6WOUPDYcQ==}
 
@@ -5813,8 +5803,9 @@ packages:
   json-buffer@3.0.1:
     resolution: {integrity: sha512-4bV5BfR2mqfQTJm+V5tPPdf+ZpuhiIvTuAB5g8kcrXOZpTT/QwwVRWBywX1ozr6lEuPdbHxwaJlm9G6mI2sfSQ==}
 
-  json-diff@1.0.6:
-    resolution: {integrity: sha512-tcFIPRdlc35YkYdGxcamJjllUhXWv4n2rK9oJ2RsAzV4FBkuV4ojKEDgcZ+kpKxDmJKv+PFK65+1tVVOnSeEqA==}
+  json-diff@1.1.1:
+    resolution: {integrity: sha512-BhlUYUV9sUgVdzeJYaWKA3xQqKEusFctW9pG85GUapp+qEeeRdLGY/Z8g1JCXzlEkTqsN+P0LZeO66LeiKEyeA==}
+    engines: {node: '>=18'}
     hasBin: true
 
   json-parse-even-better-errors@2.3.1:
@@ -8783,10 +8774,6 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@ewoudenberg/difflib@0.1.0':
-    dependencies:
-      heap: 0.2.7
-
   '@humanfs/core@0.19.2':
     dependencies:
       '@humanfs/types': 0.15.0
@@ -10258,8 +10245,6 @@ snapshots:
 
   colorette@2.0.20: {}
 
-  colors@1.4.0: {}
-
   commander@12.1.0: {}
 
   commander@14.0.3: {}
@@ -11217,8 +11202,6 @@ snapshots:
 
   he@1.2.0: {}
 
-  heap@0.2.7: {}
-
   history@5.3.0:
     dependencies:
       '@babel/runtime': 7.29.7
@@ -11942,10 +11925,8 @@ snapshots:
 
   json-buffer@3.0.1: {}
 
-  json-diff@1.0.6:
+  json-diff@1.1.1:
     dependencies:
-      '@ewoudenberg/difflib': 0.1.0
-      colors: 1.4.0
       dreamopt: 0.8.0
 
   json-parse-even-better-errors@2.3.1: {}
